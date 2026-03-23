@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Handlee', cursive;
+    background: #c7d2fe;
+    background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+    color: #1e3a8a;
+}
+
+/* CABEÇALHO */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #1e3a8a;
+    color: #e0f2fe;
+    font-family: 'Special Elite', cursive;
+    letter-spacing: 2px;
+    border-bottom: 6px solid #93c5fd;
+}
+
+/* SEÇÕES COMO PÁGINAS DE DIÁRIO */
+section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #eff6ff;
+    border-left: 8px solid #3b82f6;
+    border-radius: 8px;
+    box-shadow: 4px 4px 15px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* EFEITO DE LINHAS DE CADERNO */
+section::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: rgba(59,130,246,0.3);
+}
+
+/* TÍTULOS */
+h2 {
+    font-family: 'Special Elite', cursive;
+    border-bottom: 2px dashed #93c5fd;
+    padding-bottom: 5px;
+}
+
+/* TEXTO */
+p, li {
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* IMAGENS */
+img {
+    max-width: 100%;
+    margin-top: 15px;
+    border-radius: 8px;
+    filter: sepia(25%) hue-rotate(180deg);
+    border: 2px solid #93c5fd;
+}
+
+/* BOTÃO */
+button {
+    background-color: #1e40af;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-family: 'Handlee', cursive;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+/* CURIOSIDADE */
+#curiosidade {
+    display: none;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e3a8a;
+    color: #e0f2fe;
+    margin-top: 20px;
+    font-family: 'Special Elite', cursive;
+}
